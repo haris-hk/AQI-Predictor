@@ -1,65 +1,65 @@
 {
-  "predicted_at": "2026-12-03T18:11:02.155363+00:00",
+  "predicted_at": "2026-12-04T09:41:56.095960+00:00",
   "as_of_date": "2026-12-08",
   "forecast": [
     {
       "target_date": "2026-12-09T00:00:00.000",
       "as_of_date": "2026-12-08T00:00:00.000",
       "horizon": 1,
-      "aqi_mean": 81.86012255,
-      "aqi_mean_lower": 71.6743420511,
-      "aqi_mean_upper": 90.6740609402,
-      "aqi_max": 90.2012721444,
-      "aqi_max_lower": 76.197818957,
-      "aqi_max_upper": 103.430095046,
+      "aqi_mean": 70.7348199918,
+      "aqi_mean_lower": 62.6483425009,
+      "aqi_mean_upper": 81.4457553172,
+      "aqi_max": 92.6599724341,
+      "aqi_max_lower": 78.9685722403,
+      "aqi_max_upper": 105.8927308246,
       "band": "Moderate",
       "band_color": "#FFFF00",
       "guidance": "Unusually sensitive people should consider limiting prolonged outdoor exertion.",
-      "predicted_at": "2026-12-03T18:11:02.144Z",
-      "model_version": "2026-12-03T00:01:29.289859+00:00",
+      "predicted_at": "2026-12-04T09:41:56.080Z",
+      "model_version": "2026-12-04T03:01:08.097127+00:00",
       "city_id": "karachi_pk"
     },
     {
       "target_date": "2026-12-10T00:00:00.000",
       "as_of_date": "2026-12-08T00:00:00.000",
       "horizon": 2,
-      "aqi_mean": 90.3474271006,
-      "aqi_mean_lower": 73.6213560629,
-      "aqi_mean_upper": 104.6453003531,
-      "aqi_max": 84.5848722167,
-      "aqi_max_lower": 61.6570228375,
-      "aqi_max_upper": 102.9405684648,
-      "band": "Moderate",
-      "band_color": "#FFFF00",
-      "guidance": "Unusually sensitive people should consider limiting prolonged outdoor exertion.",
-      "predicted_at": "2026-12-03T18:11:02.144Z",
-      "model_version": "2026-12-03T00:01:29.289859+00:00",
+      "aqi_mean": 98.8249127747,
+      "aqi_mean_lower": 82.5939737582,
+      "aqi_mean_upper": 114.3355401924,
+      "aqi_max": 101.9442186125,
+      "aqi_max_lower": 79.812707471,
+      "aqi_max_upper": 120.3141285683,
+      "band": "Unhealthy for Sensitive Groups",
+      "band_color": "#FF7E00",
+      "guidance": "Children, older adults and people with heart or lung conditions should limit prolonged outdoor exertion.",
+      "predicted_at": "2026-12-04T09:41:56.080Z",
+      "model_version": "2026-12-04T03:01:08.097127+00:00",
       "city_id": "karachi_pk"
     },
     {
       "target_date": "2026-12-11T00:00:00.000",
       "as_of_date": "2026-12-08T00:00:00.000",
       "horizon": 3,
-      "aqi_mean": 90.0333864209,
-      "aqi_mean_lower": 70.8527169477,
-      "aqi_mean_upper": 106.4710654139,
-      "aqi_max": 94.8759417382,
-      "aqi_max_lower": 72.0332030091,
-      "aqi_max_upper": 117.8208202182,
+      "aqi_mean": 96.7654177471,
+      "aqi_mean_lower": 78.04560705,
+      "aqi_mean_upper": 112.6794092292,
+      "aqi_max": 96.7897593127,
+      "aqi_max_lower": 73.8236949116,
+      "aqi_max_upper": 119.2893976585,
       "band": "Moderate",
       "band_color": "#FFFF00",
       "guidance": "Unusually sensitive people should consider limiting prolonged outdoor exertion.",
-      "predicted_at": "2026-12-03T18:11:02.144Z",
-      "model_version": "2026-12-03T00:01:29.289859+00:00",
+      "predicted_at": "2026-12-04T09:41:56.080Z",
+      "model_version": "2026-12-04T03:01:08.097127+00:00",
       "city_id": "karachi_pk"
     }
   ],
   "live_scoring": {
     "aqi_mean|h1": {
       "n": 82,
-      "rmse": 15.828930481447825,
-      "mae": 11.155261095030324,
-      "bias": -6.541704355969076
+      "rmse": 16.52838539547886,
+      "mae": 11.473273452304818,
+      "bias": -7.090692414784205
     },
     "aqi_mean|h2": {
       "n": 6,
@@ -69,9 +69,9 @@
     },
     "aqi_max|h1": {
       "n": 82,
-      "rmse": 19.0801558532977,
-      "mae": 13.222205672504906,
-      "bias": -5.251983719941653
+      "rmse": 20.345272189574356,
+      "mae": 14.068484643469512,
+      "bias": -6.176140709549787
     },
     "aqi_max|h2": {
       "n": 6,
@@ -80,5 +80,5 @@
       "bias": -19.071283204696023
     }
   },
-  "model_trained_at": "2026-12-03T00:01:29.289859+00:00"
+  "model_trained_at": "2026-12-04T03:01:08.097127+00:00"
 }
