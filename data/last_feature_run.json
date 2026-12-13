@@ -1,24 +1,26 @@
 {
-  "ran_at": "2026-12-13T02:56:54.736975+00:00",
+  "ran_at": "2026-12-13T17:47:06.969824+00:00",
   "hourly_rows_fetched": 264,
   "hourly_rows_total": 38400,
-  "daily_rows_total": 1597,
+  "daily_rows_total": 1598,
   "latest_hour": "2026-12-19 23:00:00+00:00",
-  "latest_day": "2026-12-17",
+  "latest_day": "2026-12-18",
   "hopsworks_hourly": false,
   "hopsworks_daily": false,
   "quality": {
-    "rows": 1597,
+    "rows": 1598,
     "columns": 182,
-    "problems": [],
-    "thin_days": 0,
+    "problems": [
+      "1 days with < 18 hourly observations"
+    ],
+    "thin_days": 1,
     "date_min": "2022-08-04",
-    "date_max": "2026-12-17",
+    "date_max": "2026-12-18",
     "missing_days": 0,
     "duplicate_dates": 0,
     "aqi_mean_min": 15.354938271604938,
     "aqi_mean_max": 263.78961214547576,
-    "aqi_mean_median": 83.75205956907477,
+    "aqi_mean_median": 83.85206885073805,
     "columns_over_50pct_null": []
   }
 }
