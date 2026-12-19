@@ -1,21 +1,21 @@
 {
-  "predicted_at": "2026-12-19T18:28:36.833918+00:00",
+  "predicted_at": "2026-12-19T22:11:31.892678+00:00",
   "as_of_date": "2026-12-24",
   "forecast": [
     {
       "target_date": "2026-12-25T00:00:00.000",
       "as_of_date": "2026-12-24T00:00:00.000",
       "horizon": 1,
-      "aqi_mean": 66.8389218632,
-      "aqi_mean_lower": 58.4853374128,
-      "aqi_mean_upper": 77.1515047038,
-      "aqi_max": 88.4494282381,
-      "aqi_max_lower": 73.6491981938,
-      "aqi_max_upper": 99.5837652901,
+      "aqi_mean": 69.9486323751,
+      "aqi_mean_lower": 61.5950479247,
+      "aqi_mean_upper": 80.2612152157,
+      "aqi_max": 98.8169705757,
+      "aqi_max_lower": 84.0167405314,
+      "aqi_max_upper": 109.9513076277,
       "band": "Moderate",
       "band_color": "#FFFF00",
       "guidance": "Unusually sensitive people should consider limiting prolonged outdoor exertion.",
-      "predicted_at": "2026-12-19T18:28:36.815Z",
+      "predicted_at": "2026-12-19T22:11:31.877Z",
       "model_version": "2026-12-19T07:35:35.262936+00:00",
       "city_id": "karachi_pk"
     },
@@ -23,16 +23,16 @@
       "target_date": "2026-12-26T00:00:00.000",
       "as_of_date": "2026-12-24T00:00:00.000",
       "horizon": 2,
-      "aqi_mean": 89.3291462825,
-      "aqi_mean_lower": 72.2904136034,
-      "aqi_mean_upper": 104.186307473,
-      "aqi_max": 103.5421070343,
-      "aqi_max_lower": 83.2725760084,
-      "aqi_max_upper": 124.1110116357,
+      "aqi_mean": 95.4455334951,
+      "aqi_mean_lower": 78.4068008159,
+      "aqi_mean_upper": 110.3026946855,
+      "aqi_max": 105.3584304632,
+      "aqi_max_lower": 85.0888994374,
+      "aqi_max_upper": 125.9273350647,
       "band": "Unhealthy for Sensitive Groups",
       "band_color": "#FF7E00",
       "guidance": "Children, older adults and people with heart or lung conditions should limit prolonged outdoor exertion.",
-      "predicted_at": "2026-12-19T18:28:36.815Z",
+      "predicted_at": "2026-12-19T22:11:31.877Z",
       "model_version": "2026-12-19T07:35:35.262936+00:00",
       "city_id": "karachi_pk"
     },
@@ -40,16 +40,16 @@
       "target_date": "2026-12-27T00:00:00.000",
       "as_of_date": "2026-12-24T00:00:00.000",
       "horizon": 3,
-      "aqi_mean": 99.6344054797,
-      "aqi_mean_lower": 81.2287368181,
-      "aqi_mean_upper": 113.6556602368,
-      "aqi_max": 102.3821402357,
-      "aqi_max_lower": 80.5957019138,
-      "aqi_max_upper": 123.1982871698,
+      "aqi_mean": 101.9198714892,
+      "aqi_mean_lower": 83.5142028277,
+      "aqi_mean_upper": 115.9411262464,
+      "aqi_max": 104.6975512176,
+      "aqi_max_lower": 82.9111128956,
+      "aqi_max_upper": 125.5136981516,
       "band": "Unhealthy for Sensitive Groups",
       "band_color": "#FF7E00",
       "guidance": "Children, older adults and people with heart or lung conditions should limit prolonged outdoor exertion.",
-      "predicted_at": "2026-12-19T18:28:36.815Z",
+      "predicted_at": "2026-12-19T22:11:31.877Z",
       "model_version": "2026-12-19T07:35:35.262936+00:00",
       "city_id": "karachi_pk"
     }
@@ -57,9 +57,9 @@
   "live_scoring": {
     "aqi_mean|h1": {
       "n": 98,
-      "rmse": 19.219207586065792,
-      "mae": 13.316636107438464,
-      "bias": -8.245374515007144
+      "rmse": 19.51284645743318,
+      "mae": 13.568653406990634,
+      "bias": -8.497391814559311
     },
     "aqi_mean|h2": {
       "n": 6,
@@ -69,9 +69,9 @@
     },
     "aqi_max|h1": {
       "n": 98,
-      "rmse": 22.347099875117166,
-      "mae": 15.993996554062914,
-      "bias": -6.656326517640835
+      "rmse": 22.7220612978677,
+      "mae": 16.18526492951517,
+      "bias": -7.0086473034337695
     },
     "aqi_max|h2": {
       "n": 6,
