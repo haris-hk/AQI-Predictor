@@ -1,19 +1,17 @@
 {
-  "ran_at": "2026-12-24T22:57:37.421846+00:00",
+  "ran_at": "2026-12-25T03:09:29.548575+00:00",
   "hourly_rows_fetched": 264,
-  "hourly_rows_total": 38664,
+  "hourly_rows_total": 38688,
   "daily_rows_total": 1609,
-  "latest_hour": "2026-12-30 23:00:00+00:00",
+  "latest_hour": "2026-12-31 23:00:00+00:00",
   "latest_day": "2026-12-29",
   "hopsworks_hourly": false,
   "hopsworks_daily": false,
   "quality": {
     "rows": 1609,
     "columns": 182,
-    "problems": [
-      "1 days with < 18 hourly observations"
-    ],
-    "thin_days": 1,
+    "problems": [],
+    "thin_days": 0,
     "date_min": "2022-08-04",
     "date_max": "2026-12-29",
     "missing_days": 0,
