@@ -1,21 +1,21 @@
 {
-  "predicted_at": "2026-12-28T17:51:52.404565+00:00",
+  "predicted_at": "2026-12-29T01:56:02.698722+00:00",
   "as_of_date": "2027-01-02",
   "forecast": [
     {
       "target_date": "2027-01-03T00:00:00.000",
       "as_of_date": "2027-01-02T00:00:00.000",
       "horizon": 1,
-      "aqi_mean": 69.9012553751,
-      "aqi_mean_lower": 63.3293965133,
-      "aqi_mean_upper": 80.1814358256,
-      "aqi_max": 85.0669438439,
-      "aqi_max_lower": 71.1275892809,
-      "aqi_max_upper": 98.6022301425,
+      "aqi_mean": 78.5645123664,
+      "aqi_mean_lower": 71.9926535046,
+      "aqi_mean_upper": 88.8446928169,
+      "aqi_max": 95.9932704384,
+      "aqi_max_lower": 82.0539158753,
+      "aqi_max_upper": 109.5285567369,
       "band": "Moderate",
       "band_color": "#FFFF00",
       "guidance": "Unusually sensitive people should consider limiting prolonged outdoor exertion.",
-      "predicted_at": "2026-12-28T17:51:52.389Z",
+      "predicted_at": "2026-12-29T01:56:02.684Z",
       "model_version": "2026-12-28T09:30:42.356224+00:00",
       "city_id": "karachi_pk"
     },
@@ -23,16 +23,16 @@
       "target_date": "2027-01-04T00:00:00.000",
       "as_of_date": "2027-01-02T00:00:00.000",
       "horizon": 2,
-      "aqi_mean": 83.5144778756,
-      "aqi_mean_lower": 68.4225028557,
-      "aqi_mean_upper": 98.3435924664,
-      "aqi_max": 83.2458757419,
-      "aqi_max_lower": 66.0465913894,
-      "aqi_max_upper": 103.5295559857,
+      "aqi_mean": 86.9378847516,
+      "aqi_mean_lower": 71.8459097316,
+      "aqi_mean_upper": 101.7669993423,
+      "aqi_max": 89.2228825033,
+      "aqi_max_lower": 72.0235981509,
+      "aqi_max_upper": 109.5065627471,
       "band": "Moderate",
       "band_color": "#FFFF00",
       "guidance": "Unusually sensitive people should consider limiting prolonged outdoor exertion.",
-      "predicted_at": "2026-12-28T17:51:52.389Z",
+      "predicted_at": "2026-12-29T01:56:02.684Z",
       "model_version": "2026-12-28T09:30:42.356224+00:00",
       "city_id": "karachi_pk"
     },
@@ -40,16 +40,16 @@
       "target_date": "2027-01-05T00:00:00.000",
       "as_of_date": "2027-01-02T00:00:00.000",
       "horizon": 3,
-      "aqi_mean": 96.1791238507,
-      "aqi_mean_lower": 78.8617117921,
-      "aqi_mean_upper": 112.9875852165,
-      "aqi_max": 100.1474154129,
-      "aqi_max_lower": 79.9891807578,
-      "aqi_max_upper": 121.4104982116,
+      "aqi_mean": 97.5988795782,
+      "aqi_mean_lower": 80.2814675196,
+      "aqi_mean_upper": 114.4073409439,
+      "aqi_max": 105.0092089637,
+      "aqi_max_lower": 84.8509743086,
+      "aqi_max_upper": 126.2722917623,
       "band": "Unhealthy for Sensitive Groups",
       "band_color": "#FF7E00",
       "guidance": "Children, older adults and people with heart or lung conditions should limit prolonged outdoor exertion.",
-      "predicted_at": "2026-12-28T17:51:52.389Z",
+      "predicted_at": "2026-12-29T01:56:02.684Z",
       "model_version": "2026-12-28T09:30:42.356224+00:00",
       "city_id": "karachi_pk"
     }
@@ -57,27 +57,27 @@
   "live_scoring": {
     "aqi_mean|h1": {
       "n": 106,
-      "rmse": 20.125342315821165,
-      "mae": 14.455870544361947,
-      "bias": -9.61063415645913
+      "rmse": 19.9449290841376,
+      "mae": 14.32001819962177,
+      "bias": -9.430693880973083
     },
     "aqi_mean|h2": {
       "n": 7,
-      "rmse": 24.712139427105264,
-      "mae": 18.36134673416198,
-      "bias": -13.517227831765533
+      "rmse": 24.735163331395672,
+      "mae": 18.728230679562483,
+      "bias": -13.96052487059489
     },
     "aqi_max|h1": {
       "n": 106,
-      "rmse": 22.425413207854746,
-      "mae": 15.921993400700012,
-      "bias": -6.371163077995892
+      "rmse": 22.389853369107836,
+      "mae": 15.7996036150579,
+      "bias": -6.183093632555043
     },
     "aqi_max|h2": {
       "n": 7,
-      "rmse": 30.911586063339843,
-      "mae": 22.17766298925772,
-      "bias": -15.304698148535932
+      "rmse": 30.817906491547625,
+      "mae": 21.64534359762274,
+      "bias": -15.837017540170914
     }
   },
   "model_trained_at": "2026-12-28T09:30:42.356224+00:00"
