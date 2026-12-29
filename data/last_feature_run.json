@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-29T18:03:32.361997+00:00",
+  "ran_at": "2026-12-29T23:41:09.247801+00:00",
   "hourly_rows_fetched": 264,
   "hourly_rows_total": 38784,
   "daily_rows_total": 1614,
@@ -20,7 +20,7 @@
     "duplicate_dates": 0,
     "aqi_mean_min": 15.354938271604938,
     "aqi_mean_max": 263.78961214547576,
-    "aqi_mean_median": 84.04732768112046,
+    "aqi_mean_median": 83.96554182509506,
     "columns_over_50pct_null": []
   }
 }
