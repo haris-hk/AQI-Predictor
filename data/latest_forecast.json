@@ -1,21 +1,21 @@
 {
-  "predicted_at": "2027-01-01T17:27:08.343008+00:00",
+  "predicted_at": "2027-01-01T23:40:29.192437+00:00",
   "as_of_date": "2027-01-06",
   "forecast": [
     {
       "target_date": "2027-01-07T00:00:00.000",
       "as_of_date": "2027-01-06T00:00:00.000",
       "horizon": 1,
-      "aqi_mean": 62.9135812106,
-      "aqi_mean_lower": 56.6365175011,
-      "aqi_mean_upper": 73.5751520079,
-      "aqi_max": 70.3287600623,
-      "aqi_max_lower": 56.9872968039,
-      "aqi_max_upper": 82.0840552802,
+      "aqi_mean": 66.7800097477,
+      "aqi_mean_lower": 60.5029460382,
+      "aqi_mean_upper": 77.441580545,
+      "aqi_max": 77.1462115426,
+      "aqi_max_lower": 63.8047482842,
+      "aqi_max_upper": 88.9015067605,
       "band": "Moderate",
       "band_color": "#FFFF00",
       "guidance": "Unusually sensitive people should consider limiting prolonged outdoor exertion.",
-      "predicted_at": "2027-01-01T17:27:08.329Z",
+      "predicted_at": "2027-01-01T23:40:29.175Z",
       "model_version": "2027-01-01T09:26:41.355523+00:00",
       "city_id": "karachi_pk"
     },
@@ -23,16 +23,16 @@
       "target_date": "2027-01-08T00:00:00.000",
       "as_of_date": "2027-01-06T00:00:00.000",
       "horizon": 2,
-      "aqi_mean": 76.8404506201,
-      "aqi_mean_lower": 64.0928806297,
-      "aqi_mean_upper": 90.7852039766,
-      "aqi_max": 81.3207522486,
-      "aqi_max_lower": 62.7359283245,
-      "aqi_max_upper": 99.3486524874,
+      "aqi_mean": 79.6453435155,
+      "aqi_mean_lower": 66.8977735251,
+      "aqi_mean_upper": 93.5900968719,
+      "aqi_max": 82.2445389609,
+      "aqi_max_lower": 63.6597150367,
+      "aqi_max_upper": 100.2724391997,
       "band": "Moderate",
       "band_color": "#FFFF00",
       "guidance": "Unusually sensitive people should consider limiting prolonged outdoor exertion.",
-      "predicted_at": "2027-01-01T17:27:08.329Z",
+      "predicted_at": "2027-01-01T23:40:29.175Z",
       "model_version": "2027-01-01T09:26:41.355523+00:00",
       "city_id": "karachi_pk"
     },
@@ -40,16 +40,16 @@
       "target_date": "2027-01-09T00:00:00.000",
       "as_of_date": "2027-01-06T00:00:00.000",
       "horizon": 3,
-      "aqi_mean": 88.4041676121,
-      "aqi_mean_lower": 73.2384334646,
-      "aqi_mean_upper": 103.8969139098,
-      "aqi_max": 88.0203167104,
-      "aqi_max_lower": 67.8876873362,
-      "aqi_max_upper": 108.6861082211,
+      "aqi_mean": 87.607013613,
+      "aqi_mean_lower": 72.4412794655,
+      "aqi_mean_upper": 103.0997599107,
+      "aqi_max": 91.1925201158,
+      "aqi_max_lower": 71.0598907417,
+      "aqi_max_upper": 111.8583116266,
       "band": "Moderate",
       "band_color": "#FFFF00",
       "guidance": "Unusually sensitive people should consider limiting prolonged outdoor exertion.",
-      "predicted_at": "2027-01-01T17:27:08.329Z",
+      "predicted_at": "2027-01-01T23:40:29.175Z",
       "model_version": "2027-01-01T09:26:41.355523+00:00",
       "city_id": "karachi_pk"
     }
@@ -57,27 +57,27 @@
   "live_scoring": {
     "aqi_mean|h1": {
       "n": 110,
-      "rmse": 19.65757248825739,
-      "mae": 14.0852259914426,
-      "bias": -9.367484891478734
+      "rmse": 19.828935844373774,
+      "mae": 14.22723347690716,
+      "bias": -9.509492376943287
     },
     "aqi_mean|h2": {
       "n": 7,
-      "rmse": 24.87721544739497,
-      "mae": 19.405216995712856,
-      "bias": -12.473357570214661
+      "rmse": 24.902411534211055,
+      "mae": 19.485064904458103,
+      "bias": -12.393509661469412
     },
     "aqi_max|h1": {
       "n": 110,
-      "rmse": 22.204229598954935,
-      "mae": 15.887148263979308,
-      "bias": -5.942715922097791
+      "rmse": 22.289333853820757,
+      "mae": 15.97950288186653,
+      "bias": -6.140082638153005
     },
     "aqi_max|h2": {
       "n": 7,
-      "rmse": 31.088088063565102,
-      "mae": 22.7632143200562,
-      "bias": -14.719146817737453
+      "rmse": 31.128356690694424,
+      "mae": 22.869678198383195,
+      "bias": -14.612682939410458
     }
   },
   "model_trained_at": "2027-01-01T09:26:41.355523+00:00"
